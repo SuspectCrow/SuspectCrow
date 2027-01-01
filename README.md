@@ -25,7 +25,7 @@
 
 I started my software journey 6 years ago. Today, I am a **Unreal Engine (C++)** game developer, meticulous about performance, optimization, and clean code architecture.
 
-I work with **YUMEXE**, an indie team, on [FAKE ME](https://store.steampowered.com/app/4990840/FAKE_ME/), a Steam game made by a team of four, two of us developers. I designed a large part of its networking systems, and I build Unreal Engine editor tools for its localization workflow.
+I work on [FAKE ME](https://store.steampowered.com/app/4990840/FAKE_ME/), a Steam game, with the **YUMEXE** team. I designed a large part of its networking systems, and I build Unreal Engine editor tools for its localization workflow.
 
 Before that, I co-founded **Eclion Software** (2024–2026). I contributed to the development and Steam release of [Envguard](https://store.steampowered.com/app/3117800/Envguard/), and handled most of the publishing process of "Envguard Mobile" on the Samsung Galaxy Store. I take active roles in developing complex systems like Co-op Multiplayer mechanics, in-game tools, and gameplay programming.
 
