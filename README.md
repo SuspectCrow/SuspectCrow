@@ -21,11 +21,13 @@
 
 # Hi there, I'm Kerem (SuspectCrow) 👋
 
-### 🚀 Unreal Engine Developer & Backend Specialist
+### 🚀 Unreal Engine Developer | Gameplay Systems, Editor Tools & Multiplayer
 
 I started my software journey 6 years ago. Today, I am a **Unreal Engine (C++)** game developer, meticulous about performance, optimization, and clean code architecture.
 
-As the Co-Founder of **Eclion Software**, I managed the publication process of our games "Envguard" and "Envguard Mobile" on Steam and the Samsung Store. I take active roles in developing complex systems like Co-op Multiplayer mechanics, in-game tools, and gameplay programming.
+I work with **YUMEXE**, an indie team, on [FAKE ME](https://store.steampowered.com/app/4990840/FAKE_ME/), a Steam game built by two developers. I designed a large part of its networking systems, and I build Unreal Engine editor tools for its localization workflow.
+
+Before that, I co-founded **Eclion Software** (2024–2026). I contributed to the development and Steam release of [Envguard](https://store.steampowered.com/app/3117800/Envguard/), and handled most of the publishing process of "Envguard Mobile" on the Samsung Galaxy Store. I take active roles in developing complex systems like Co-op Multiplayer mechanics, in-game tools, and gameplay programming.
 
 Beyond game development, I build robust mobile applications using my ASP.Net backend experience with React Native (currently developing ‘Crowpedia’) and SQL database architectures for scalable data persistence.
 
