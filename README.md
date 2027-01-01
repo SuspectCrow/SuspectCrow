@@ -3,7 +3,10 @@
 
   <br/><br/>
 
-  <a href="https://www.linkedin.com/in/kerem-aydın-97973b297/" target="_blank">
+  <a href="https://suspectcrow.github.io" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Website&label=&color=0085FF&style=flat-square" height="25" alt="website" />
+  </a>
+  <a href="https://www.linkedin.com/in/kerem-aydin-sc" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=flat-square" height="25" alt="linkedin" />
   </a>
   <a href="https://www.youtube.com/@SuspectCrow" target="_blank">
